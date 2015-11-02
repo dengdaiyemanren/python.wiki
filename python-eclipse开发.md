@@ -2,4 +2,8 @@
 http://www.cnblogs.com/Bonker/p/3584707.html
 
 ## python安装 ##
+下载python: https://www.python.org/downloads/release/python-350/
 ## eclipse插件安装 ##
+http://pydev.org/updates 安装pydev
+
+
