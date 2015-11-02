@@ -19,3 +19,9 @@ http://scrapy-chs.readthedocs.org/zh_CN/latest/intro/install.html#intro-install
 
 2. 执行命令          
 >  pip install Scrapy
+
+3. libxml2 libxslt 安装
+https://pypi.python.org/simple/lxml/下载安装
+lxml-3.1.0.win-amd64-py3.2.exe
+
+
