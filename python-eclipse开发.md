@@ -5,5 +5,6 @@ http://www.cnblogs.com/Bonker/p/3584707.html
 下载python: https://www.python.org/downloads/release/python-350/
 ## eclipse插件安装 ##
 http://pydev.org/updates 安装pydev
+配置好python解释器的路径
 
 
