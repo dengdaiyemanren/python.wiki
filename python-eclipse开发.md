@@ -17,5 +17,6 @@ http://scrapy-chs.readthedocs.org/zh_CN/latest/intro/install.html#intro-install
 1. pip(默认集成了) 
 从 https://pip.pypa.io/en/latest/installing.html 安装 pip
 
-2. 执行命令 
+2. 执行命令  
+
 > pip install Scrapy
