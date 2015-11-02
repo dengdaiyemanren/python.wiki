@@ -7,4 +7,6 @@ http://www.cnblogs.com/Bonker/p/3584707.html
 http://pydev.org/updates 安装pydev
 配置好python解释器的路径
 
-
+## scrapy包安装 ##
+参考URL:
+http://scrapy-chs.readthedocs.org/zh_CN/latest/intro/tutorial.html
