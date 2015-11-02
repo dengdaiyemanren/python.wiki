@@ -33,6 +33,8 @@ http://xmlsoft.org/downloads.html
 https://pypi.python.org/simple/lxml/下载安装
 lxml-3.1.0.win-amd64-py3.2.exe
 
+ftp://ftp.zlatkovic.com/libxml/
+
 5、mingw
 http://sourceforge.net/projects/mingw/postdownload?source=dlp
 http://jingyan.baidu.com/article/455a99509c76d8a1662778f6.html
