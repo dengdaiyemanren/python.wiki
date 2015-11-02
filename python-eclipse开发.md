@@ -1,5 +1,7 @@
 参考URL：
 http://www.cnblogs.com/Bonker/p/3584707.html
+http://www.tuicool.com/articles/URNVV3E
+
 
 ## python安装 ##
 下载python: https://www.python.org/downloads/release/python-350/
@@ -19,9 +21,18 @@ http://scrapy-chs.readthedocs.org/zh_CN/latest/intro/install.html#intro-install
 
 2. 执行命令          
 >  pip install Scrapy
+3.安装cyton
+http://cython.org/#download
+> python setup.py install 
 
-3. libxml2 libxslt 安装
+4. libxml2 libxslt 安装
+ftp://ftp.zlatkovic.com/libxml/64bit/
+
+http://xmlsoft.org/downloads.html
+
 https://pypi.python.org/simple/lxml/下载安装
 lxml-3.1.0.win-amd64-py3.2.exe
 
-
+5、mingw
+http://sourceforge.net/projects/mingw/postdownload?source=dlp
+http://jingyan.baidu.com/article/455a99509c76d8a1662778f6.html
