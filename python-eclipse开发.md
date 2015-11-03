@@ -32,6 +32,7 @@ http://xmlsoft.org/downloads.html
 
 https://pypi.python.org/simple/lxml/下载安装
 lxml-3.1.0.win-amd64-py3.2.exe
+lxml-3.4.4.win-amd64-py2.7.exe
 
 ftp://ftp.zlatkovic.com/libxml/
 
