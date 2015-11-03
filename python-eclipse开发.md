@@ -6,6 +6,9 @@ http://www.tuicool.com/articles/URNVV3E
 ## python安装 ##
 下载python: https://www.python.org/downloads/release/python-350/
 ## eclipse插件安装 ##
+下载包：
+http://sourceforge.net/projects/pydev/?source=typ_redirect
+
 http://pydev.org/updates 安装pydev
 配置好python解释器的路径
 
