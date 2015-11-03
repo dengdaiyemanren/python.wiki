@@ -1,4 +1,6 @@
 http://xmlsoft.org/sources/
+http://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a000/0014186131194415d50558b7a1c424f9fb52b84dc9c965c000
+
 参考URL：
 http://www.cnblogs.com/Bonker/p/3584707.html
 http://www.tuicool.com/articles/URNVV3E
