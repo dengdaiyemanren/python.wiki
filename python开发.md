@@ -48,3 +48,6 @@ pywin32-219.win-amd64-py2.7
 
 http://sourceforge.net/projects/pywin32/?source=typ_redirect
 
+## scrapy学习 ##
+参考URL:
+http://segmentfault.com/a/1190000000583419
