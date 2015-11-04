@@ -7,10 +7,13 @@ http://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a0
 
 下载python: https://www.python.org/downloads/release/python-350/
 ## eclipse插件安装 ##
-下载包：
+
+下载包:
 http://sourceforge.net/projects/pydev/?source=typ_redirect
 
-http://pydev.org/updates 安装pydev
+安装pydev:
+http://pydev.org/updates 
+
 配置好python解释器的路径
 
 ## scrapy包安装 ##
