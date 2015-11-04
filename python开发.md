@@ -40,4 +40,9 @@ ImportError: No module named MySQLdb
 下载地址：
 http://www.codegood.com/archives/129
 
+## 错误1 ##
+no module named win32api
+下载pywin32:
+pywin32-219.win-amd64-py2.7
+http://sourceforge.net/projects/pywin32/?source=typ_redirect
 
