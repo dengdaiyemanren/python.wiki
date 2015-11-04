@@ -33,3 +33,13 @@ http://scrapy-chs.readthedocs.org/zh_CN/latest/intro/tutorial.html
 https://pypi.python.org/simple/lxml/下载
 lxml-3.4.4.win-amd64-py2.7.exe
 
+## 安装mysql ##
+出现错误：
+ImportError: No module named MySQLdb
+
+下载地址：
+ImportError: No module named MySQLdb
+
+http://www.codegood.com/archives/129
+
+
