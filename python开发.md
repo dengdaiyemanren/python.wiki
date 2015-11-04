@@ -38,8 +38,6 @@ lxml-3.4.4.win-amd64-py2.7.exe
 ImportError: No module named MySQLdb
 
 下载地址：
-ImportError: No module named MySQLdb
-
 http://www.codegood.com/archives/129
 
 
