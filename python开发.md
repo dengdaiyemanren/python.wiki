@@ -69,4 +69,7 @@ http://segmentfault.com/a/1190000000583419
 </pre>
 
 运行项目
-scrapy crawl xieqiustock
+>  scrapy crawl hq
+
+保存数据
+> scrapy crawl hq -o items.json
