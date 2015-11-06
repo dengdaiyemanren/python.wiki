@@ -52,6 +52,18 @@ http://sourceforge.net/projects/pywin32/?source=typ_redirect
 参考URL:
 http://segmentfault.com/a/1190000000583419
 
-1. 初始化工程
->  scrapy startproject tutorial
+初始化工程
 
+>  scrapy startproject tutorial
+   
+目录结构
+<pre>
+├── scrapy.cfg
+└── tutorial
+    ├── __init__.py
+    ├── items.py
+    ├── pipelines.py
+    ├── settings.py
+    └── spiders
+        └── __init__.py
+</pre>
