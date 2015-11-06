@@ -51,3 +51,7 @@ http://sourceforge.net/projects/pywin32/?source=typ_redirect
 ## scrapy学习 ##
 参考URL:
 http://segmentfault.com/a/1190000000583419
+
+1. 初始化工程
+> scrapy startproject tutorial
+
