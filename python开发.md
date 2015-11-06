@@ -67,3 +67,6 @@ http://segmentfault.com/a/1190000000583419
     └── spiders
         └── __init__.py
 </pre>
+
+运行项目
+scrapy crawl xieqiustock
