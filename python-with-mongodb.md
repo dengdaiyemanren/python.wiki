@@ -3,7 +3,7 @@ Get Started:
 https://docs.mongodb.org/getting-started/python/
 
 ### intall pymongo ###
->> pip install pymongo
+> pip install pymongo
 
 ### download mongdb ###
 URL:
