@@ -8,3 +8,6 @@ https://docs.mongodb.org/getting-started/python/
 ### download mongdb ###
 URL:
 https://www.mongodb.org/dr/fastdl.mongodb.org/win32/mongodb-win32-x86_64-3.0.7.zip/download
+
+### set classpath ###
+D:\tool\mongodb\mongodb-win32-x86_64-3.0.7\bin
