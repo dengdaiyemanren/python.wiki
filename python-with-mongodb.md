@@ -2,6 +2,9 @@
 Get Started:
 https://docs.mongodb.org/getting-started/python/
 
+Extend:
+http://cloud.51cto.com/art/201311/418290.htm
+
 ### intall pymongo ###
 > pip install pymongo
 
