@@ -3,6 +3,8 @@ Get Started:
 https://docs.mongodb.org/getting-started/python/
 
 Extend:
+Mongodb千万级数据在python下的综合压力测试及应用探讨
+
 http://cloud.51cto.com/art/201311/418290.htm
 
 ### intall pymongo ###
