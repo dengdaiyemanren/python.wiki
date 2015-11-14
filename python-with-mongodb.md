@@ -16,5 +16,6 @@ D:\tool\mongodb\mongodb-win32-x86_64-3.0.7\bin
 first should mkdir
 > $ mkdir /data/db
 > windows: d:/data/db
+
 then run 
 > $ ./mongod
