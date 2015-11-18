@@ -15,6 +15,8 @@ http://sourceforge.net/projects/pydev/?source=typ_redirect
 http://pydev.org/updates 
 
 配置好python解释器的路径
+## 安装依赖包 ##
+>pip install -r requirement.txt
 
 ## scrapy包安装 ##
 安装指南:
