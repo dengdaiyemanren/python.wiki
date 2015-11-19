@@ -18,3 +18,34 @@ http://www.cnblogs.com/wang_yb/archive/2011/04/21/2024311.html
 ## AngularJS ##
 ### 教程 ###
 http://www.runoob.com/angularjs/angularjs-tutorial.html
+
+### 典型例子 ###
+````javascript
+<!DOCTYPE html>
+<html>
+<script src="http://apps.bdimg.com/libs/angular.js/1.3.9/angular.min.js"></script>
+<body>
+
+<div ng-app="myApp" ng-controller="personCtrl">
+
+名: <input type="text" ng-model="firstName"><br>
+姓: <input type="text" ng-model="lastName"><br>
+<br>
+姓名: {{fullName()}}
+
+</div>
+
+<script>
+var app = angular.module('myApp', []);
+app.controller('personCtrl', function($scope) {
+    $scope.firstName = "John";
+    $scope.lastName = "Doe";
+    $scope.fullName = function() {
+        return $scope.firstName + " " + $scope.lastName;
+    }
+});
+</script>
+
+</body>
+</html>
+````
