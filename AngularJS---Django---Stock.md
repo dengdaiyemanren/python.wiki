@@ -49,3 +49,8 @@ app.controller('personCtrl', function($scope) {
 </body>
 </html>
 ````
+
+## angularJSAndDjango ##
+### 示例参考 ###
+angularJS和Django融合在一起的示例：
+http://www.cnblogs.com/lanye/p/3591089.html
