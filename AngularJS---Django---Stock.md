@@ -1,4 +1,4 @@
-## Django安装 ##
+## Django ##
 ### 教程 ###
 http://www.runoob.com/django/django-tutorial.html
 
@@ -14,3 +14,7 @@ python manage.py runserver
 ### 引用js路径 ###
 参考：
 http://www.cnblogs.com/wang_yb/archive/2011/04/21/2024311.html
+
+## AngularJS ##
+### 教程 ###
+http://www.runoob.com/angularjs/angularjs-tutorial.html
