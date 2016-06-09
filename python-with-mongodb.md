@@ -29,7 +29,7 @@ first should mkdir
 then run 
 > $ ./mongod
 
-### linux 安装 ###
+### linux 下面 安装 ###
 #### 创建一个文件 ####
 create a /etc/yum.repos.d/mongodb-org-2.6.repo
 #### 安装 ####
