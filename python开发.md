@@ -6,6 +6,7 @@ http://www.liaoxuefeng.com/wiki/001374738125095c955c1e6d8bb493182103fac9270762a0
 ## python安装 ##
 
 下载python: https://www.python.org/downloads/release/python-350/
+下载continuum python：https://www.continuum.io/downloads
 ## eclipse插件安装 ##
 
 下载包:
