@@ -14,4 +14,5 @@ Fedora / Redhat : ``sudo yum install python-matplotlib`
 https://github.com/mwaskom/seaborn
 ### 安装 ###
 pip install seaborn
+
 conda install seaborn
