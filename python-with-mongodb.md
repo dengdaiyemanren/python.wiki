@@ -39,3 +39,7 @@ yum install -y mongodb-org
 /etc/yum.conf 
 
 exclude=mongodb-org,mongodb-org-server,mongodb-org-shell,mongodb-org-mongos,mongodb-org-tools
+
+
+## python 链接的例子 ##
+https://github.com/mongolab/mongodb-driver-examples/blob/master/python/pymongo_simple_example.py
