@@ -109,7 +109,8 @@ ts.get_hist_data('cyb'）#获取创业板指数k线数据
     //导入数据库中
     df = ts.get_hist_data('600848') 
     engine = create_engine('mysql://root:root@192.168.236.131/stock?charset=utf8')
-    df.to_sql('tick_data',engine,index=True,if_exists="append")
+    dtype = {'date':sqlalchemy.DateTime(),'code':sqlalchemy.Integer}
+    df.to_sql('hist_tick_data',engine,index=True,if_exists="append",dtype= dtype)
    
 
 ````
