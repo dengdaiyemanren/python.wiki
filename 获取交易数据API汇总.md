@@ -105,3 +105,11 @@ ts.get_hist_data('zxb'）#获取中小板指数k线数据
 ts.get_hist_data('cyb'）#获取创业板指数k线数据
 </pre>
 
+````python
+    //导入数据库中
+    df = ts.get_hist_data('600848') 
+    engine = create_engine('mysql://root:root@192.168.236.131/stock?charset=utf8')
+    df.to_sql('tick_data',engine,index=True,if_exists="append")
+   
+
+````
