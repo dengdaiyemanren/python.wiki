@@ -38,3 +38,10 @@
 * v_ma20:20日均量
 * turnover:换手率[注：指数无此项]
 
+调用方法：
+
+````python
+import tushare as ts
+
+ts.get_hist_data('600848') #一次性获取全部日k线数据
+````
